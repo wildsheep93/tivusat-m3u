@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+
+import json
+import subprocess
+import sys
+import operator
+
+host = sys.argv[1]
+port = int(sys.argv[2])
+
+with open('sdt.json') as f:
+    sdt=json.load(f)
+with open('nit.json') as f:
+    nit=json.load(f)
+
+tsids = {}
+channels = {}
+for item in nit:
+     for node in item['#nodes']:
+#        print(node.get('transport_stream_id')) 
+         try:
+             for subnode in node.get('#nodes'):
+                 if subnode['#name'] == 'satellite_delivery_system_descriptor':
+                     tsids[node['transport_stream_id']] = [subnode['fec_inner'].replace('/', ''), int(int(subnode['frequency'].replace(',','')) / 1000000), int(int(subnode['symbol_rate'].replace(',','')) / 1000 ), subnode['polarization'][0], subnode['modulation_system'].replace('-',''), subnode['modulation_type'], subnode.get('roll_off', 0) ]
+                 if subnode['#name'] == 'eacem_logical_channel_number_descriptor':
+                     for channel in subnode['#nodes']:
+                         if (channel['#name'] == 'service') & (channel['visible_service'] == True):
+                             channels[channel['service_id']] = []
+                             channels[channel['service_id']].append(channel['logical_channel_number'])
+         except:
+             continue
+
+for item in sdt:
+     for node in item['#nodes']:
+         if (node['#name'] == 'service') & (node.get('#nodes') != None):
+               sid = node['service_id']
+#               print(sid)
+               try:
+                   channels[sid].append(node['#nodes'][0]['service_name'])
+                   channels[sid].append(item['transport_stream_id'])
+               except:
+                   continue
+pids = {}
+for tsid in tsids:
+    pat = subprocess.run(f"timeout 25 curl -s http://{host}:{port}/?src=3\\&freq={tsids[tsid][1]}\\&pol={tsids[tsid][3]}\\&msys={tsids[tsid][4]}\\&mtype={tsids[tsid][5]}\\&plts=on\\&sr={tsids[tsid][2]}\\&fec={tsids[tsid][0]}\\&ro={tsids[tsid][6]}\\&pids=0 | tstables --json-output -", shell=True, text=True, check=True, capture_output=True)
+    pat_json = json.loads(pat.stdout)
+    pmt_pids = []
+    for node in pat_json:
+          for subnode in node['#nodes']:
+             if subnode['#name'] == 'service':
+                 pmt_pids.append(str(subnode.get('program_map_pid')))
+    pmt = subprocess.run(f"timeout 25 curl -s http://{host}:{port}/?src=3\\&freq={tsids[tsid][1]}\\&pol={tsids[tsid][3]}\\&msys={tsids[tsid][4]}\\&mtype={tsids[tsid][5]}\\&plts=on\\&sr={tsids[tsid][2]}\\&fec={tsids[tsid][0]}\\&ro={tsids[tsid][6]}\\&pids={','.join(pmt_pids)} | tstables --json-output -", shell=True, text=True, check=True, capture_output=True)
+    pmt_json = json.loads(pmt.stdout)
+    for service in pmt_json:
+         sid=service['service_id']
+         pids[sid] = []
+         for node in service['#nodes']:
+             if node['#name'] == 'component':
+                 pids[sid].append(node.get('elementary_pid'))
+#                 print(pids)
+
+for channel in dict(sorted(channels.items(), key=operator.itemgetter(1))):
+#    print(channel)
+    if pids.get(channel) != None:
+        print(str(channels[channel][0]) + '|' + str(channels[channel][1]) + '|' + '|'.join(map(str,tsids[channels[channel][2]])) + '|' + ','.join(map(str,pids.get(channel))))

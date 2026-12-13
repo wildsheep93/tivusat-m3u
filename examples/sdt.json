@@ -1,0 +1,3520 @@
+[
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Arte HD",
+            "service_provider_name": "REAL LIFE",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 1307
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 319,
+    "transport_stream_id": 11900,
+    "version": 0
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Bloomberg European TV",
+            "service_provider_name": "AL JAZEERA",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 7302
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Al Jazeera English HD",
+            "service_provider_name": "AL JAZEERA",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 7306
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 13100,
+    "version": 3
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "CGTN",
+            "service_provider_name": "CGTN",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 1706
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 12600,
+    "version": 0
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai News 24 HD",
+            "service_provider_name": "RAI",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17711
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Gulp HD",
+            "service_provider_name": "RAI",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17712
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Sport HD",
+            "service_provider_name": "RAI",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17714
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 5 HD",
+            "service_provider_name": "RAI",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17716
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "UNINETTUNO UNIVERSITY TV",
+            "service_provider_name": "RAI",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17718
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Puglia",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17731
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Basilicata",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17732
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Calabria",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17733
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Sicilia",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17734
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Liguria",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17735
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Toscana",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17736
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Umbria",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17737
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Marche",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17738
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Piemonte",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17739
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Lombardia",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17740
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Emilia-Romagna",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17741
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Veneto",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17742
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR S\u00FCdtirol",
+            "service_provider_name": "RAI",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17743
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Valle d'Aosta",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17744
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Sardegna",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17745
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Abruzzo",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17746
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Molise",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17747
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Campania",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17748
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Friuli Venezia Giulia",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17749
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Furlanija Julijska Krajina",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17750
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Trentino Alto Adige Trento",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17751
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Trentino Alto Adige Bolzano",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17752
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 TGR Lazio",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17753
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 12500,
+    "version": 1
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Radio Freccia",
+            "service_provider_name": "PEOPLE TV",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3630
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "RADIO ITALIA s.m.i.",
+            "service_provider_name": "PEOPLE TV",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3632
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Radio Sportiva",
+            "service_provider_name": "PEOPLE TV",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3637
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "RTL 102.5",
+            "service_provider_name": "PEOPLE TV",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3642
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "RADIO ZETA ITALIANA",
+            "service_provider_name": "PEOPLE TV",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3643
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Radio 24",
+            "service_provider_name": "PEOPLE TV",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3644
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "R.ONDA D'URTO",
+            "service_provider_name": "PEOPLE TV",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3645
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "DEEJAY",
+            "service_provider_name": "PEOPLE TV",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3651
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "CAPITAL",
+            "service_provider_name": "PEOPLE TV",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3652
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "M DUE O",
+            "service_provider_name": "PEOPLE TV",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3653
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "popolare",
+            "service_provider_name": "PEOPLE TV",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3656
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "San Marino RTV HD",
+            "service_provider_name": "PEOPLE TV",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 7256
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Radio Mater",
+            "service_provider_name": "PEOPLE TV",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 7280
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 7200,
+    "version": 9
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "CCTV-4 HD",
+            "service_provider_name": "CCTV",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 871
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "CGTN HD",
+            "service_provider_name": "CCTV",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 872
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "CGTN Documentary HD",
+            "service_provider_name": "CCTV",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 873
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 15400,
+    "version": 1
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "INULTRA",
+            "service_provider_name": "INULTRA",
+            "service_type": 17
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3050
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 8400,
+    "version": 4
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Cielo HD",
+            "service_provider_name": "SKY",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4120
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "TV8 HD",
+            "service_provider_name": "SKY",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 7260
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 64511,
+    "transport_stream_id": 6800,
+    "version": 4
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 1 HD",
+            "service_provider_name": "RAI",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3401
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 2 HD",
+            "service_provider_name": "RAI",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3402
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 3 HD",
+            "service_provider_name": "RAI",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3403
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 4 HD",
+            "service_provider_name": "RAI",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3405
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Movie HD",
+            "service_provider_name": "RAI",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3406
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai 4K",
+            "service_provider_name": "RAI",
+            "service_type": 31
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3407
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Senato",
+            "service_provider_name": "RAI",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3408
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Radio 1",
+            "service_provider_name": "RAI",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3441
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Radio 2",
+            "service_provider_name": "RAI",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3442
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Radio 3",
+            "service_provider_name": "RAI",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 3443
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 5200,
+    "version": 1
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Vatican Media Europa HD",
+            "service_provider_name": "ARTURO LT",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 2004
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 8900,
+    "version": 2
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Discovery Turbo",
+            "service_provider_name": "SKY",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4321
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "GIALLO",
+            "service_provider_name": "SKY",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4322
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Nove",
+            "service_provider_name": "SKY",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4323
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "HGTV Italy",
+            "service_provider_name": "SKY",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4334
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 1000,
+    "version": 1
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Parole di Vita",
+            "service_provider_name": "NHK JAPAN",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 510
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "RTL 102.5 HD",
+            "service_provider_name": "NHK JAPAN",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 514
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "RADIOFRECCIA HD",
+            "service_provider_name": "NHK JAPAN",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 515
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "RADIO ZETA HD",
+            "service_provider_name": "NHK JAPAN",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 516
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "RTL 102.5 CALIENTE",
+            "service_provider_name": "NHK JAPAN",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 517
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "People TV-Rete 7",
+            "service_provider_name": "NHK JAPAN",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 518
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "RVS-Accendi la Speranza",
+            "service_provider_name": "NHK JAPAN",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 519
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "NHK WORLD JAPAN",
+            "service_provider_name": "NHK JAPAN",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 533
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 900,
+    "version": 7
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "DW English HD",
+            "service_provider_name": "DW",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 13101
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "BBC News Europe",
+            "service_provider_name": "DW",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 13104
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "DW08",
+            "service_provider_name": "DW",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 13121
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "DW09",
+            "service_provider_name": "DW",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 13122
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "DW02",
+            "service_provider_name": "DW",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 13124
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "RFI Francais",
+            "service_provider_name": "DW",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 13130
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 5000,
+    "version": 4
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "TELERADIOPACE",
+            "service_provider_name": "TELERADIOPACE",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 2208
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 252,
+    "transport_stream_id": 500,
+    "version": 7
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Al Jazeera HD",
+            "service_provider_name": "AL JAZEERA HD",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 1601
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "ACI SPORT TV",
+            "service_provider_name": "AL JAZEERA HD",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 1613
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 9300,
+    "version": 0
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "KBS HD",
+            "service_provider_name": "JUWELO",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4901
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "CNBC HD",
+            "service_provider_name": "JUWELO",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4902
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Sender Neu Jerusalem",
+            "service_provider_name": "JUWELO",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4910
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Radio Supersound",
+            "service_provider_name": "JUWELO",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4954
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Radio Margherita",
+            "service_provider_name": "JUWELO",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4957
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Arte Investimenti",
+            "service_provider_name": "JUWELO",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4993
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Telecupole",
+            "service_provider_name": "JUWELO",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4994
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Solo Calcio",
+            "service_provider_name": "JUWELO",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4996
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 13300,
+    "version": 8
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "TRT World HD",
+            "service_provider_name": "EURONEWS",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 803
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "France 24 HD (en Francais)",
+            "service_provider_name": "EURONEWS",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 807
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "France 24 HD (in English)",
+            "service_provider_name": "EURONEWS",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 808
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 15300,
+    "version": 0
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Swiss Pop",
+            "service_provider_name": "RADIO SWISS",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17235
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Swiss Jazz",
+            "service_provider_name": "RADIO SWISS",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17236
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Swiss Classica",
+            "service_provider_name": "RADIO SWISS",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 17247
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 12300,
+    "version": 1
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "FREEDOM",
+            "service_provider_name": "M7group",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16924
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "MEZZO",
+            "service_provider_name": "M7group",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16939
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Horse TV HD",
+            "service_provider_name": "M7group",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16942
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Super!",
+            "service_provider_name": "M7group",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16947
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "BeJoy.kids",
+            "service_provider_name": "M7group",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16949
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "DIM",
+            "service_provider_name": "M7group",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16950
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 12100,
+    "version": 1
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "TRAVELXP 4K",
+            "service_provider_name": "4K",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4603
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Museum 4K",
+            "service_provider_name": "4K",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4604
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "MyZenTV 4K",
+            "service_provider_name": "4K",
+            "service_type": 31
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4605
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "DAYSTAR HD",
+            "service_provider_name": "4K",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 4608
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 11100,
+    "version": 3
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "wedotv Big Stories",
+            "service_provider_name": "WEDOTV",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 262
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 11300,
+    "version": 3
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Hot Bird 4k1",
+            "service_provider_name": "HOT BIRD 4K1",
+            "service_type": 31
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 1209
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 9200,
+    "version": 4
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Sonlife",
+            "service_provider_name": "REAL LIFE",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 14809
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 8100,
+    "version": 4
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Radio Maria",
+            "service_provider_name": "TELESPAZIO",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 732
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "RDS",
+            "service_provider_name": "TELESPAZIO",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 736
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "DimSuono Roma",
+            "service_provider_name": "TELESPAZIO",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 737
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "ANNI 60",
+            "service_provider_name": "TELESPAZIO",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 738
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Radio Kiss Kiss",
+            "service_provider_name": "TELESPAZIO",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 742
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "DISCORADIO",
+            "service_provider_name": "TELESPAZIO",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 768
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 7000,
+    "version": 5
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "wedotv Movies",
+            "service_provider_name": "WEDO",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 713
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 5300,
+    "version": 1
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "LA7CINEMA",
+            "service_provider_name": "MEDIASET",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 73
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "LA7 HD",
+            "service_provider_name": "MEDIASET",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 79
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "TELESARDEGNA",
+            "service_provider_name": "MEDIASET",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 80
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "TV2000 HD",
+            "service_provider_name": "MEDIASET",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 91
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "R101",
+            "service_provider_name": "MEDIASET",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 101
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Radio Monte Carlo",
+            "service_provider_name": "MEDIASET",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 102
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "VIRGIN RADIO",
+            "service_provider_name": "MEDIASET",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 104
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Radio 105",
+            "service_provider_name": "MEDIASET",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 105
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 190,
+    "transport_stream_id": 6000,
+    "version": 1
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Cine34 HD",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 111
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "VIRGIN RADIO",
+            "service_provider_name": "MEDIASET",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 118
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "RADIO MONTE CARLO",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 119
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "20Mediaset HD",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 120
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Italia1 HD",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 121
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Canale5 HD",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 122
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rete4 HD",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 123
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Iris HD",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 124
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Boing",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 126
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "La5 HD",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 127
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "TGCOM24 HD",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 128
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Mediaset Extra HD",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 129
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Mediaset\u00A0Italia2 HD",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 130
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "TOPcrime HD",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 132
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Cartoonito",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 133
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Focus HD",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 134
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "27Twentyseven HD",
+            "service_provider_name": "MEDIASET HD",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 135
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 272,
+    "transport_stream_id": 1200,
+    "version": 6
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Real Time",
+            "service_provider_name": "SKY",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 15201
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "DMAX",
+            "service_provider_name": "SKY",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 15202
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Food Network",
+            "service_provider_name": "SKY",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 15203
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Discovery",
+            "service_provider_name": "SKY",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 15212
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 300,
+    "version": 1
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "TRM h24",
+            "service_provider_name": "TVA",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16922
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Padre Pio Tv",
+            "service_provider_name": "TVA",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16952
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Radio Italia TV HD",
+            "service_provider_name": "TVA",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16962
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "EQUtv",
+            "service_provider_name": "TVA",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16963
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Radio Italia Live",
+            "service_provider_name": "TVA",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16966
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "MARCOPOLO TRAVEL TV",
+            "service_provider_name": "TVA",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16971
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Radio Kiss Kiss TV",
+            "service_provider_name": "TVA",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16976
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "RDS Social TV",
+            "service_provider_name": "TVA",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16977
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Radio Number One",
+            "service_provider_name": "TVA",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16981
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Canzoni Napoletane",
+            "service_provider_name": "TVA",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16982
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "TVA Vicenza",
+            "service_provider_name": "TVA",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16988
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "VIDEOLINA",
+            "service_provider_name": "TVA",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 16992
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 15800,
+    "version": 9
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "La C Sat",
+            "service_provider_name": "QVC HD",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 1329
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "ER24",
+            "service_provider_name": "QVC HD",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 1333
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 15700,
+    "version": 5
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "running",
+        "service_id": 272
+      },
+      {
+        "#name": "service",
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "running",
+        "service_id": 273
+      },
+      {
+        "#name": "service",
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "running",
+        "service_id": 274
+      },
+      {
+        "#name": "service",
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "running",
+        "service_id": 275
+      },
+      {
+        "#name": "service",
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "running",
+        "service_id": 276
+      },
+      {
+        "#name": "service",
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "running",
+        "service_id": 277
+      },
+      {
+        "#name": "service",
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "running",
+        "service_id": 278
+      },
+      {
+        "#name": "service",
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "running",
+        "service_id": 279
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai YoYo HD",
+            "service_provider_name": "RAI",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8511
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Radio 2 Visual",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8512
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Storia HD",
+            "service_provider_name": "RAI",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8518
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Camera Deputati",
+            "service_provider_name": "RAI",
+            "service_type": 1
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8519
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Scuola HD",
+            "service_provider_name": "RAI",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8521
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Premium HD",
+            "service_provider_name": "RAI",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8522
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "tiv\u00F9 la guida",
+            "service_provider_name": "RAI",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8523
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Radio 3 Classica",
+            "service_provider_name": "RAI",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": false,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8524
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai GrParlamento",
+            "service_provider_name": "RAI",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": false,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8525
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Isoradio",
+            "service_provider_name": "RAI",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": false,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8526
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Radio Techete'",
+            "service_provider_name": "RAI",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": false,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8527
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Radio Live Napoli",
+            "service_provider_name": "RAI",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": false,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8528
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Radio Kids",
+            "service_provider_name": "RAI",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": false,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8529
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "No Name Radio",
+            "service_provider_name": "RAI",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": false,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8530
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Radio Tutta Italiana",
+            "service_provider_name": "RAI",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": false,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8531
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Radio 1 L'Ora della Venezia Giulia",
+            "service_provider_name": "RAI",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": false,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8532
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Radio 1 Sport",
+            "service_provider_name": "RAI",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": false,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8533
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Radio Trst A",
+            "service_provider_name": "RAI",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": false,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8534
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Rai Radio S\u00FCdtirol",
+            "service_provider_name": "RAI",
+            "service_type": 2
+          }
+        ],
+        "ca_mode": false,
+        "eit_present_following": true,
+        "eit_schedule": true,
+        "running_status": "running",
+        "service_id": 8535
+      }
+    ],
+    "actual": true,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 12400,
+    "version": 1
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Euronews English HD",
+            "service_provider_name": "REAL LIFE",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 9022
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Euronews Italian",
+            "service_provider_name": "REAL LIFE",
+            "service_type": 22
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 9023
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 9000,
+    "version": 2
+  },
+  {
+    "#name": "SDT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 17
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Svoboda",
+            "service_provider_name": "SVOBODA",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 101
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Svoboda News",
+            "service_provider_name": "SVOBODA",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 102
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Gordon Live",
+            "service_provider_name": "SVOBODA",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 103
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Russia's Future",
+            "service_provider_name": "SVOBODA",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 104
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Svoboda+",
+            "service_provider_name": "SVOBODA",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 105
+      },
+      {
+        "#name": "service",
+        "#nodes": [
+          {
+            "#name": "service_descriptor",
+            "service_name": "Belarus Tomorrow",
+            "service_provider_name": "SVOBODA",
+            "service_type": 25
+          }
+        ],
+        "ca_mode": true,
+        "eit_present_following": false,
+        "eit_schedule": false,
+        "running_status": "undefined",
+        "service_id": 106
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "original_network_id": 318,
+    "transport_stream_id": 12200,
+    "version": 1
+  }
+]

@@ -1,0 +1,2090 @@
+[
+  {
+    "#name": "NIT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 16
+      },
+      {
+        "#name": "network_name_descriptor",
+        "network_name": "RAI"
+      },
+      {
+        "#name": "linkage_descriptor",
+        "#nodes": [
+          {
+            "#name": "private_data",
+            "#nodes": [
+              "54 49 56 55 53 41 54 20 31 2E 30 00 00 00 19"
+            ]
+          }
+        ],
+        "linkage_type": 2,
+        "original_network_id": 318,
+        "service_id": 8511,
+        "transport_stream_id": 12400
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "service_list_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "service_id": 8511,
+                "service_type": 1
+              },
+              {
+                "#name": "service",
+                "service_id": 8512,
+                "service_type": 1
+              },
+              {
+                "#name": "service",
+                "service_id": 8522,
+                "service_type": 25
+              },
+              {
+                "#name": "service",
+                "service_id": 8518,
+                "service_type": 25
+              },
+              {
+                "#name": "service",
+                "service_id": 8521,
+                "service_type": 25
+              },
+              {
+                "#name": "service",
+                "service_id": 8520,
+                "service_type": 1
+              },
+              {
+                "#name": "service",
+                "service_id": 8519,
+                "service_type": 1
+              },
+              {
+                "#name": "service",
+                "service_id": 272,
+                "service_type": 12
+              },
+              {
+                "#name": "service",
+                "service_id": 273,
+                "service_type": 12
+              },
+              {
+                "#name": "service",
+                "service_id": 274,
+                "service_type": 12
+              },
+              {
+                "#name": "service",
+                "service_id": 275,
+                "service_type": 12
+              },
+              {
+                "#name": "service",
+                "service_id": 276,
+                "service_type": 12
+              },
+              {
+                "#name": "service",
+                "service_id": 277,
+                "service_type": 12
+              },
+              {
+                "#name": "service",
+                "service_id": 278,
+                "service_type": 12
+              },
+              {
+                "#name": "service",
+                "service_id": 279,
+                "service_type": 12
+              }
+            ]
+          },
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "2/3",
+            "frequency": "10,992,160,000",
+            "modulation_system": "DVB-S",
+            "modulation_type": "QPSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 0,
+        "transport_stream_id": 12400
+      }
+    ],
+    "actual": true,
+    "current": true,
+    "network_id": 318,
+    "version": 1
+  },
+  {
+    "#name": "NIT",
+    "#nodes": [
+      {
+        "#name": "metadata",
+        "pid": 16
+      },
+      {
+        "#name": "network_name_descriptor",
+        "network_name": "eCLUTCH"
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "11,919,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "roll_off": "0.35",
+            "symbol_rate": "29,900,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 29,
+                "service_id": 73,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 7,
+                "service_id": 79,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 822,
+                "service_id": 80,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 18,
+                "service_id": 91,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 615,
+                "service_id": 105,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 616,
+                "service_id": 104,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 617,
+                "service_id": 101,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 618,
+                "service_id": 102,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 190,
+        "preferred_section": 0,
+        "transport_stream_id": 6000
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "5/6",
+            "frequency": "11,296,000,000",
+            "modulation_system": "DVB-S",
+            "modulation_type": "QPSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 412,
+                "service_id": 2208,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 252,
+        "preferred_section": 1,
+        "transport_stream_id": 500
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "11,432,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "roll_off": "0.25",
+            "symbol_rate": "29,900,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 34,
+                "service_id": 111,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 67,
+                "service_id": 119,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 20,
+                "service_id": 120,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 4,
+                "service_id": 123,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 5,
+                "service_id": 122,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 6,
+                "service_id": 121,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 11,
+                "service_id": 124,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 12,
+                "service_id": 127,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 16,
+                "service_id": 130,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 17,
+                "service_id": 129,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 25,
+                "service_id": 128,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 39,
+                "service_id": 132,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 40,
+                "service_id": 126,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 41,
+                "service_id": 133,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 22,
+                "service_id": 134,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 68,
+                "service_id": 118,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 27,
+                "service_id": 135,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 272,
+        "preferred_section": 0,
+        "transport_stream_id": 1200
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "11,258,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "roll_off": "0.25",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 28,
+                "service_id": 15202,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 31,
+                "service_id": 15201,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 33,
+                "service_id": 15203,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 37,
+                "service_id": 15212,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 0,
+        "transport_stream_id": 300
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "11,373,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "roll_off": "0.25",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 73,
+                "service_id": 533,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 454,
+                "service_id": 510,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 36,
+                "service_id": 514,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 66,
+                "service_id": 515,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 65,
+                "service_id": 516,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 62,
+                "service_id": 517,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 420,
+                "service_id": 518,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 645,
+                "service_id": 519,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 900
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "11,393,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "roll_off": "0.25",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 9,
+                "service_id": 4323,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 38,
+                "service_id": 4322,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 56,
+                "service_id": 4334,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 59,
+                "service_id": 4321,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 1000
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "11,727,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "roll_off": "0.25",
+            "symbol_rate": "29,900,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 85,
+                "service_id": 13101,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 656,
+                "service_id": 13130,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 667,
+                "service_id": 13124,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 669,
+                "service_id": 13121,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 670,
+                "service_id": 13122,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 70,
+                "service_id": 13104,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 0,
+        "transport_stream_id": 5000
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "11,765,840,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "roll_off": "0.20",
+            "symbol_rate": "29,900,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 1,
+                "service_id": 3401,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 2,
+                "service_id": 3402,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 3,
+                "service_id": 3403,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 10,
+                "service_id": 3405,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 14,
+                "service_id": 3406,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 210,
+                "service_id": 3407,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 601,
+                "service_id": 3441,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 602,
+                "service_id": 3442,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 603,
+                "service_id": 3443,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 89,
+                "service_id": 3408,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 0,
+        "transport_stream_id": 5200
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "11,785,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "roll_off": "0.20",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 30,
+                "service_id": 713,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 0,
+        "transport_stream_id": 5300
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "12,111,000,000",
+            "modulation_system": "DVB-S",
+            "modulation_type": "QPSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 608,
+                "service_id": 736,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 609,
+                "service_id": 737,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 625,
+                "service_id": 768,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 627,
+                "service_id": 738,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 633,
+                "service_id": 732,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 643,
+                "service_id": 742,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 0,
+        "transport_stream_id": 7000
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "12,149,440,000",
+            "modulation_system": "DVB-S",
+            "modulation_type": "QPSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 550,
+                "service_id": 7256,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 610,
+                "service_id": 3642,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 611,
+                "service_id": 3643,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 620,
+                "service_id": 3632,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 612,
+                "service_id": 3630,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 621,
+                "service_id": 3653,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 622,
+                "service_id": 3652,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 623,
+                "service_id": 3651,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 624,
+                "service_id": 3644,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 626,
+                "service_id": 3645,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 634,
+                "service_id": 7280,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 635,
+                "service_id": 3656,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 644,
+                "service_id": 3637,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 0,
+        "transport_stream_id": 7200
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "12,322,000,000",
+            "modulation_system": "DVB-S",
+            "modulation_type": "QPSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 79,
+                "service_id": 14809,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 0,
+        "transport_stream_id": 8100
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "5/6",
+            "frequency": "12,379,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "roll_off": "0.20",
+            "symbol_rate": "30,000,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 223,
+                "service_id": 3050,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 0,
+        "transport_stream_id": 8400
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "12,476,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "roll_off": "0.20",
+            "symbol_rate": "29,900,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 815,
+                "service_id": 2004,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 0,
+        "transport_stream_id": 8900
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "2/3",
+            "frequency": "12,520,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "roll_off": "0.20",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 86,
+                "service_id": 9022,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 58,
+                "service_id": 9023,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 0,
+        "transport_stream_id": 9000
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "5/6",
+            "frequency": "12,558,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "roll_off": "0.20",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 230,
+                "service_id": 1209,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 0,
+        "transport_stream_id": 9200
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "12,577,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "roll_off": "0.25",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 77,
+                "service_id": 1601,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 52,
+                "service_id": 1613,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 0,
+        "transport_stream_id": 9300
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "10,727,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "roll_off": "0.25",
+            "symbol_rate": "30,000,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 220,
+                "service_id": 4604,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 222,
+                "service_id": 4605,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 225,
+                "service_id": 4603,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 83,
+                "service_id": 4608,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 11100
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "2/3",
+            "frequency": "10,775,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "roll_off": "0.25",
+            "symbol_rate": "29,900,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 60,
+                "service_id": 262,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 11300
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "2/3",
+            "frequency": "10,930,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "roll_off": "0.20",
+            "symbol_rate": "30,000,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 444,
+                "service_id": 16942,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 74,
+                "service_id": 16924,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 49,
+                "service_id": 16939,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 76,
+                "service_id": 16950,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 47,
+                "service_id": 16947,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 447,
+                "service_id": 16949,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 12100
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "2/3",
+            "frequency": "10,949,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "roll_off": "0.20",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 94,
+                "service_id": 101,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 95,
+                "service_id": 102,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 96,
+                "service_id": 105,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 97,
+                "service_id": 104,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 98,
+                "service_id": 106,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 99,
+                "service_id": 103,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 12200
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "2/3",
+            "frequency": "10,971,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "roll_off": "0.20",
+            "symbol_rate": "29,700,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 661,
+                "service_id": 17235,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 662,
+                "service_id": 17236,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 663,
+                "service_id": 17247,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 12300
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "2/3",
+            "frequency": "10,992,160,000",
+            "modulation_system": "DVB-S",
+            "modulation_type": "QPSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 43,
+                "service_id": 8511,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 202,
+                "service_id": 8512,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 15,
+                "service_id": 8522,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 23,
+                "service_id": 8518,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 26,
+                "service_id": 8521,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 90,
+                "service_id": 8519,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 500,
+                "service_id": 8523,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 607,
+                "service_id": 8524,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 605,
+                "service_id": 8525,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 604,
+                "service_id": 8526,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 638,
+                "service_id": 8527,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 640,
+                "service_id": 8528,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 639,
+                "service_id": 8529,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 636,
+                "service_id": 8530,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 637,
+                "service_id": 8531,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 641,
+                "service_id": 8532,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 606,
+                "service_id": 8533,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 642,
+                "service_id": 8534,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 619,
+                "service_id": 8535,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 12400
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "11,013,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "roll_off": "0.20",
+            "symbol_rate": "29,900,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 13,
+                "service_id": 17716,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 21,
+                "service_id": 17714,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 24,
+                "service_id": 17711,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 42,
+                "service_id": 17712,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 301,
+                "service_id": 17744,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 302,
+                "service_id": 17739,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 303,
+                "service_id": 17735,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 304,
+                "service_id": 17740,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 305,
+                "service_id": 17742,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 306,
+                "service_id": 17752,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 307,
+                "service_id": 17751,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 308,
+                "service_id": 17743,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 309,
+                "service_id": 17749,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 310,
+                "service_id": 17750,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 311,
+                "service_id": 17741,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 312,
+                "service_id": 17736,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 313,
+                "service_id": 17738,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 314,
+                "service_id": 17737,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 315,
+                "service_id": 17753,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 316,
+                "service_id": 17746,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 317,
+                "service_id": 17747,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 318,
+                "service_id": 17748,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 319,
+                "service_id": 17731,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 320,
+                "service_id": 17732,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 321,
+                "service_id": 17733,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 322,
+                "service_id": 17745,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 323,
+                "service_id": 17734,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 701,
+                "service_id": 17718,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 12500
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "11,034,000,000",
+            "modulation_system": "DVB-S",
+            "modulation_type": "QPSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 187,
+                "service_id": 1706,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 12600
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "11,137,410,000",
+            "modulation_system": "DVB-S",
+            "modulation_type": "QPSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 82,
+                "service_id": 7302,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 71,
+                "service_id": 7306,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 13100
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "2/3",
+            "frequency": "11,179,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "roll_off": "0.20",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 422,
+                "service_id": 4994,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 629,
+                "service_id": 4954,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 630,
+                "service_id": 4957,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 868,
+                "service_id": 4993,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 54,
+                "service_id": 4996,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 91,
+                "service_id": 4901,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 81,
+                "service_id": 4902,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 413,
+                "service_id": 4910,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 13300
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "11,565,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "roll_off": "0.20",
+            "symbol_rate": "29,900,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 69,
+                "service_id": 808,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 72,
+                "service_id": 803,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 75,
+                "service_id": 807,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 15300
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "5/6",
+            "frequency": "11,585,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "roll_off": "0.25",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 88,
+                "service_id": 873,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 87,
+                "service_id": 872,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 92,
+                "service_id": 871,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 15400
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "11,642,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "roll_off": "0.20",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 411,
+                "service_id": 1329,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 518,
+                "service_id": 1333,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 15700
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "2/3",
+            "frequency": "11,662,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "roll_off": "0.20",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 35,
+                "service_id": 16962,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 50,
+                "service_id": 16977,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 51,
+                "service_id": 16963,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 63,
+                "service_id": 16966,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 64,
+                "service_id": 16976,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 445,
+                "service_id": 16952,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 519,
+                "service_id": 16922,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 631,
+                "service_id": 16981,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 646,
+                "service_id": 16982,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 819,
+                "service_id": 16992,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 832,
+                "service_id": 16988,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 55,
+                "service_id": 16971,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 318,
+        "preferred_section": 1,
+        "transport_stream_id": 15800
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "10,892,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "horizontal",
+            "roll_off": "0.20",
+            "symbol_rate": "27,500,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 48,
+                "service_id": 1307,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 319,
+        "preferred_section": 1,
+        "transport_stream_id": 11900
+      },
+      {
+        "#name": "transport_stream",
+        "#nodes": [
+          {
+            "#name": "satellite_delivery_system_descriptor",
+            "fec_inner": "3/4",
+            "frequency": "12,072,000,000",
+            "modulation_system": "DVB-S2",
+            "modulation_type": "8PSK",
+            "orbital_position": "13.0",
+            "polarization": "vertical",
+            "roll_off": "0.20",
+            "symbol_rate": "29,900,000",
+            "west_east_flag": "east"
+          },
+          {
+            "#name": "eacem_logical_channel_number_descriptor",
+            "#nodes": [
+              {
+                "#name": "service",
+                "logical_channel_number": 8,
+                "service_id": 7260,
+                "visible_service": true
+              },
+              {
+                "#name": "service",
+                "logical_channel_number": 19,
+                "service_id": 4120,
+                "visible_service": true
+              }
+            ]
+          }
+        ],
+        "original_network_id": 64511,
+        "preferred_section": 0,
+        "transport_stream_id": 6800
+      }
+    ],
+    "actual": false,
+    "current": true,
+    "network_id": 319,
+    "version": 10
+  }
+]

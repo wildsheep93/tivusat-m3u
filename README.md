@@ -5,6 +5,8 @@ Generates a m3u playlist for [tivùsat](https://en.wikipedia.org/wiki/Tiv%C3%B9s
 ## Description
 [minisatip](https://github.com/catalinii/minisatip) does not provide any support for LCN numbering, this script parses the relevant DVB metadata tables to generate an m3u playlist with tivùsat channels compatible with most of the players. The file is served using minitsatip's http server. A .timer runs the script weekly to update the playlist. sysusers.d and tmpfiles.d files create automatically the relevant user and m3u file with the correct permissions.
 
+The main parser is re-written in python and reads the JSON output of tstables.
+
 ## Getting Started
 
 ### Dependencies
@@ -12,6 +14,7 @@ Generates a m3u playlist for [tivùsat](https://en.wikipedia.org/wiki/Tiv%C3%B9s
 * A running linux system with systemd
 * [TSDuck](https://tsduck.io/) package to read the binary tables
 * A running minisatip istance
+* Python runtime
 
 ### Examples
 
@@ -21,13 +24,14 @@ see examples/ directory for:
 * Example NIT (Network Information Table)
 * Example SDT (Service Description Table)
 * Example M3U File
+* JSON Tables 
 
 ### Installing
 
 * Install minisatip from your favourite source
 * Clone this repository to local folder:
 ```
-git clone
+git clone https://github.com/wildsheep93/tivusat-m3u.git
 ```
 * If your package does not come with a .service file for minitsatip you can copy from the systemd/ folder along with its config:
 ```
@@ -35,12 +39,13 @@ sudo cp systemd/minisatip.service /etc/systemd/system/
 sudo cp minisatip.conf /etc/minitsatip.conf
 sudo vi /etc/minisatip.conf
 ```
-* Customize the config file and copy it along with the script to /usr/local/
+* Customize the config file and copy it along with the script and the python parser to /usr/local/
 ```
 vi tivusat-m3u.conf
 ```
 ```
 sudo cp tivusat-m3u.sh /usr/local/bin/
+sudo cp tivusat-parser /usr/local/bin/
 sudo cp tivusat-m3u.conf /usr/local/etc/
 ```
 * Copy the .service and .timer files to /etc/systemd/system/ and enable the timer
@@ -82,7 +87,7 @@ journalctl -u tivusat.m3u
 * ~~Move script configuration to separate file~~
 * Improve logging
 * Improve retry logic
-* Rewrite parser in python
+* ~~Rewrite parser in python~~
 
 ## License
 
