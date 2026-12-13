@@ -5,6 +5,8 @@ Generates a m3u playlist for [tivùsat](https://en.wikipedia.org/wiki/Tiv%C3%B9s
 ## Description
 [minisatip](https://github.com/catalinii/minisatip) does not provide any support for LCN numbering, this script parses the relevant DVB metadata tables to generate an m3u playlist with tivùsat channels compatible with most of the players. The file is served using minitsatip's http server. A .timer runs the script weekly to update the playlist. sysusers.d and tmpfiles.d files create automatically the relevant user and m3u file with the correct permissions.
 
+**Check also the python-rewrite branch**
+
 ## Getting Started
 
 ### Dependencies
@@ -82,7 +84,7 @@ journalctl -u tivusat.m3u
 * ~~Move script configuration to separate file~~
 * Improve logging
 * Improve retry logic
-* Rewrite parser in python
+* ~~Rewrite parser in python~~
 
 ## License
 
